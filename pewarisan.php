@@ -15,11 +15,11 @@ class Hiu extends Paus {
     }
 }
 
-$Paus1 = new Hiu();
-$Paus1->laut = "biru";
+$Hiu1 = new Hiu();
+$Hiu1->laut = "biru";
 echo "laut: $Paus1->laut<br>";
-$Paus1->memakanikan();
-$Paus1->memakanNemo();    
+$Hiu1->memakanikan();
+$Hiu1->memakanNemo();    
 
 ?>
 
